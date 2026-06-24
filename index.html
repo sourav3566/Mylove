@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>A Letter For You, My Love</title>
+<meta name="description" content="A place where you can rest when the world feels heavy." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Parisienne&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Caveat:wght@400;600&family=Quicksand:wght@400;500;600&family=Great+Vibes&display=swap" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Opening -->
+<div class="opening" id="opening">
+  <div class="stars" id="stars"></div>
+  <div class="opening-content">
+    <h1 class="opening-name" id="openName">MERA VEENU</h1>
+    <p class="opening-line" data-step="1">Before you start another difficult day...</p>
+    <p class="opening-line" data-step="2">Before another early meeting...</p>
+    <p class="opening-line" data-step="3">Before another moment where you feel alone...</p>
+    <p class="opening-line" data-step="4">I want you to remember something.</p>
+    <p class="opening-reveal" id="openReveal">You never carry any of this alone.</p>
+    <button class="open-btn" id="openBtn" style="display:none">Open My Letter ❤️</button>
+  </div>
+</div>
+
+<!-- Floating bg -->
+<div class="floating-bg" id="floatingBg"></div>
+
+<!-- Music toggle -->
+<button class="music-toggle" id="musicToggle" aria-label="Play voice memo">
+  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+  <span id="musicLabel">Play voice memo</span>
+</button>
+
+<!-- Cat -->
+<div class="cat" id="cat">
+  <button id="catBtn" aria-label="Pet the cat">
+    <svg viewBox="0 0 100 100">
+      <path d="M75 70 Q92 55 88 38" stroke="oklch(0.55 0.04 30)" stroke-width="6" stroke-linecap="round" fill="none" style="transform-origin:75px 70px;animation:tailSway 2.4s ease-in-out infinite"/>
+      <ellipse cx="50" cy="68" rx="26" ry="20" fill="oklch(0.65 0.05 30)"/>
+      <ellipse cx="50" cy="70" rx="18" ry="12" fill="oklch(0.92 0.03 60)"/>
+      <circle cx="50" cy="44" r="22" fill="oklch(0.65 0.05 30)"/>
+      <polygon points="32,30 36,14 46,26" fill="oklch(0.55 0.05 30)"/>
+      <polygon points="68,30 64,14 54,26" fill="oklch(0.55 0.05 30)"/>
+      <polygon points="35,27 38,19 43,26" fill="oklch(0.85 0.06 15)"/>
+      <polygon points="65,27 62,19 57,26" fill="oklch(0.85 0.06 15)"/>
+      <ellipse cx="42" cy="44" rx="3" ry="4" fill="#2a1a1a" style="transform-origin:42px 44px;animation:blink 5s infinite"/>
+      <ellipse cx="58" cy="44" rx="3" ry="4" fill="#2a1a1a" style="transform-origin:58px 44px;animation:blink 5s infinite"/>
+      <circle cx="43" cy="43" r=".8" fill="#fff"/><circle cx="59" cy="43" r=".8" fill="#fff"/>
+      <path d="M48 51 L52 51 L50 54 Z" fill="oklch(0.7 0.1 15)"/>
+      <path d="M50 54 Q47 57 45 55 M50 54 Q53 57 55 55" stroke="#2a1a1a" stroke-width="1" fill="none" stroke-linecap="round"/>
+      <path d="M38 52 L28 50 M38 54 L28 56 M62 52 L72 50 M62 54 L72 56" stroke="#2a1a1a" stroke-width=".6"/>
+      <circle cx="38" cy="52" r="3" fill="oklch(0.85 0.08 15 / .6)"/>
+      <circle cx="62" cy="52" r="3" fill="oklch(0.85 0.08 15 / .6)"/>
+    </svg>
+    <div class="cat-msg" id="catMsg" style="display:none"></div>
+  </button>
+</div>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero center">
+    <p class="label">a letter for</p>
+    <h1>My Wifey</h1>
+    <div class="hero-grid container">
+      <div class="hero-text" style="text-align:left">
+        <p>I know this project has been draining you.</p>
+        <p>I know waking up at 4:30 AM just to give updates feels unfair.</p>
+        <p>I know some days feel endless.</p>
+        <p>I know there are moments when you miss home, miss us, miss our cat, and wish this chapter would end.</p>
+        <p class="quote">If I could take even a little of that weight from your shoulders, I would. Every single day. Without hesitation.</p>
+      </div>
+      <div class="hero-img">
+        <img src="glowing-thread.jpg" alt="A couple connected by a glowing thread across the distance" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Wish -->
+  <section>
+    <h2 class="section-title">What I Wish You Could See</h2>
+    <div class="grid-2 container" id="wishGrid"></div>
+  </section>
+
+  <!-- Timeline -->
+  <section>
+    <h2 class="section-title">Our Little Timeline</h2>
+    <p class="subtitle">Tap a moment.</p>
+    <div class="timeline-scroll">
+      <div class="timeline-track" id="timeline"></div>
+    </div>
+  </section>
+
+  <!-- Voice -->
+  <section>
+    <div class="narrow center">
+      <h2 class="section-title">When You Need To Hear Me</h2>
+      <p class="subtitle">Whenever the distance feels too big, press play.</p>
+      <div class="paper-card voice-card">
+        <div class="voice-row">
+          <button class="play-btn" id="voiceBtn" aria-label="Play voice memo">
+            <svg id="voiceIcon" width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+          </button>
+          <div class="wave" id="wave"></div>
+        </div>
+        <p class="voice-quote">"Hey love — just breathe. I'm right here."</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Love Jar -->
+  <section>
+    <div class="narrow center">
+      <h2 class="section-title">The Love Jar</h2>
+      <p class="subtitle">Hundreds of little notes. Take as many as you need.</p>
+      <div class="jar-wrap">
+        <svg viewBox="0 0 200 240" id="jarSvg" aria-hidden="true"></svg>
+        <button class="jar-btn" id="jarBtn">✨ Open One</button>
+        <div class="jar-note paper-card" id="jarNote" style="display:none"><p></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comfort -->
+  <section class="center">
+    <h2 class="section-title" style="font-size:clamp(28px,4vw,36px)">If today is heavy...</h2>
+    <button class="comfort-btn" id="comfortBtn">Today Is Too Much</button>
+  </section>
+
+  <div class="comfort-overlay" id="comfortOverlay">
+    <div class="comfort-content" id="comfortContent"></div>
+  </div>
+
+  <!-- Waiting -->
+  <section>
+    <h2 class="section-title">Things Waiting For You</h2>
+    <div class="waiting-grid" id="waitingGrid"></div>
+  </section>
+
+  <!-- Final letter -->
+  <section>
+    <div class="paper-card letter">
+      <p class="salut">My Wifey,</p>
+      <p>I know this season is difficult.</p>
+      <p>I know some mornings start too early. I know some meetings feel pointless. I know there are moments where the distance hurts.</p>
+      <p>But I need you to know something.</p>
+      <p>None of this changes what you mean to me.</p>
+      <p>Not the project. Not the stress. Not the miles between us.</p>
+      <p>You are still my favorite person.</p>
+      <p>You are still the first thing I think about when I wake up.</p>
+      <p>You are still the person I want to tell everything to.</p>
+      <p>And no matter how long this chapter lasts...</p>
+      <p>You never face it alone.</p>
+      <p>Because you have me.</p>
+      <p class="end">Always. Forever.</p>
+      <p class="end">Your dudu ❤️</p>
+    </div>
+    <p class="footer-note">Built with love by the husband who misses you every single day.</p>
+  </section>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
